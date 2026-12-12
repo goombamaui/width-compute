@@ -1,0 +1,154 @@
+model,target,arm,stem,seed,training_flops,hit,epochs_seen
+three conv blocks,0.61,GPU 28ep,2,30,557988480000,False,28
+three conv blocks,0.61,GPU 28ep,2,31,557988480000,False,28
+three conv blocks,0.61,GPU 28ep,3,30,1046001600000,False,28
+three conv blocks,0.61,GPU 28ep,3,31,1046001600000,False,28
+three conv blocks,0.61,GPU 28ep,3,32,1046001600000,False,28
+three conv blocks,0.61,GPU 28ep,3,33,1046001600000,False,28
+three conv blocks,0.61,GPU 28ep,4,30,1673360640000,False,28
+three conv blocks,0.61,GPU 28ep,4,31,1673360640000,False,28
+three conv blocks,0.61,GPU 28ep,4,32,1673360640000,False,28
+three conv blocks,0.61,GPU 28ep,4,33,1673360640000,False,28
+three conv blocks,0.61,GPU 28ep,4,34,1673360640000,False,28
+three conv blocks,0.61,GPU 28ep,4,35,1673360640000,False,28
+three conv blocks,0.61,GPU 28ep,5,30,2440065600000,False,28
+three conv blocks,0.61,GPU 28ep,5,31,2440065600000,False,28
+three conv blocks,0.61,GPU 28ep,5,32,1917194400000,True,28
+three conv blocks,0.61,GPU 28ep,5,33,2440065600000,False,28
+three conv blocks,0.61,GPU 28ep,5,34,2440065600000,False,28
+three conv blocks,0.61,GPU 28ep,5,35,2265775200000,True,28
+three conv blocks,0.61,GPU 28ep,6,30,2270579040000,True,28
+three conv blocks,0.61,GPU 28ep,6,31,1673058240000,True,28
+three conv blocks,0.61,GPU 28ep,6,32,1912066560000,True,28
+three conv blocks,0.61,GPU 28ep,6,33,1434049920000,True,28
+three conv blocks,0.61,GPU 28ep,6,34,2509587360000,True,28
+three conv blocks,0.61,GPU 28ep,6,35,1673058240000,True,28
+three conv blocks,0.61,GPU 28ep,7,30,1411557840000,True,28
+three conv blocks,0.61,GPU 28ep,7,31,1882077120000,True,28
+three conv blocks,0.61,GPU 28ep,7,32,784198800000,True,28
+three conv blocks,0.61,GPU 28ep,7,33,1725237360000,True,28
+three conv blocks,0.61,GPU 28ep,7,34,1097878320000,True,28
+three conv blocks,0.61,GPU 28ep,7,35,1568397600000,True,28
+three conv blocks,0.61,GPU 28ep,8,30,1792368000000,True,28
+three conv blocks,0.61,GPU 28ep,8,31,1394064000000,True,28
+three conv blocks,0.61,GPU 28ep,8,32,1792368000000,True,28
+three conv blocks,0.61,GPU 28ep,8,33,1593216000000,True,28
+three conv blocks,0.61,GPU 28ep,8,34,1593216000000,True,28
+three conv blocks,0.61,GPU 28ep,8,35,1593216000000,True,28
+three conv blocks,0.61,GPU 28ep,9,30,1232204400000,True,28
+three conv blocks,0.61,GPU 28ep,9,31,2217967920000,True,28
+three conv blocks,0.61,GPU 28ep,9,32,1478645280000,True,28
+three conv blocks,0.61,GPU 28ep,9,33,1971527040000,True,28
+three conv blocks,0.61,GPU 28ep,9,34,1725086160000,True,28
+three conv blocks,0.61,GPU 28ep,9,35,1478645280000,True,28
+three conv blocks,0.61,GPU 28ep,10,30,1493532000000,True,28
+three conv blocks,0.61,GPU 28ep,10,31,2090944800000,True,28
+three conv blocks,0.61,GPU 28ep,10,32,1792238400000,True,28
+three conv blocks,0.61,GPU 28ep,10,33,2389651200000,True,28
+three conv blocks,0.61,GPU 28ep,10,34,2090944800000,True,28
+three conv blocks,0.61,GPU 28ep,10,35,1493532000000,True,28
+three conv blocks,0.61,GPU 28ep,12,30,1672669440000,True,28
+three conv blocks,0.61,GPU 28ep,12,31,2509004160000,True,28
+three conv blocks,0.61,GPU 28ep,12,32,2090836800000,True,28
+three conv blocks,0.61,GPU 28ep,12,33,1672669440000,True,28
+three conv blocks,0.61,GPU 28ep,12,34,1672669440000,True,28
+three conv blocks,0.61,GPU 28ep,12,35,2090836800000,True,28
+three conv blocks,0.61,GPU 28ep,16,30,2150426880000,True,28
+three conv blocks,0.61,GPU 28ep,16,31,4300853760000,True,28
+three conv blocks,0.61,GPU 28ep,16,32,2867235840000,True,28
+three conv blocks,0.61,GPU 28ep,16,33,2867235840000,True,28
+three conv blocks,0.61,GPU 28ep,16,34,4300853760000,True,28
+three conv blocks,0.61,GPU 28ep,16,35,3584044800000,True,28
+three conv blocks,0.61,GPU 28ep,24,30,6211883520000,True,28
+three conv blocks,0.61,GPU 28ep,24,31,7764854400000,True,28
+three conv blocks,0.61,GPU 28ep,32,30,10830551040000,True,28
+three conv blocks,0.61,GPU 28ep,32,31,5415275520000,True,28
+three conv blocks,0.61,MPS 28ep,2,93,557988480000,False,28
+three conv blocks,0.61,MPS 28ep,2,94,557988480000,False,28
+three conv blocks,0.61,MPS 28ep,4,93,1673360640000,False,28
+three conv blocks,0.61,MPS 28ep,4,94,1673360640000,False,28
+three conv blocks,0.61,MPS 28ep,6,93,2151074880000,True,28
+three conv blocks,0.61,MPS 28ep,6,94,2270579040000,True,28
+three conv blocks,0.61,MPS 28ep,8,93,1593216000000,True,28
+three conv blocks,0.61,MPS 28ep,8,94,1792368000000,True,28
+three conv blocks,0.61,MPS 28ep,12,93,2090836800000,True,28
+three conv blocks,0.61,MPS 28ep,12,94,2509004160000,True,28
+three conv blocks,0.61,MPS 28ep,16,93,3584044800000,True,28
+three conv blocks,0.61,MPS 28ep,16,94,2150426880000,True,28
+three conv blocks,0.61,MPS 28ep,24,93,6211883520000,True,28
+three conv blocks,0.61,MPS 28ep,24,94,4658912640000,True,28
+three conv blocks,0.61,MPS 28ep,32,93,5415275520000,True,28
+three conv blocks,0.61,MPS 28ep,32,94,8122913280000,True,28
+three conv blocks,0.61,long 80ep,3,30,2988576000000,False,80
+three conv blocks,0.61,long 80ep,3,31,2988576000000,False,80
+three conv blocks,0.61,long 80ep,3,32,2988576000000,False,80
+three conv blocks,0.61,long 80ep,3,33,2988576000000,False,80
+three conv blocks,0.61,long 80ep,4,30,4781030400000,False,80
+three conv blocks,0.61,long 80ep,4,31,4781030400000,False,80
+three conv blocks,0.61,long 80ep,4,32,4781030400000,False,80
+three conv blocks,0.61,long 80ep,4,33,4781030400000,False,80
+three conv blocks,0.61,long 80ep,4,34,4781030400000,False,80
+three conv blocks,0.61,long 80ep,4,35,4781030400000,False,80
+three conv blocks,0.61,long 80ep,5,30,4880131200000,True,80
+three conv blocks,0.61,long 80ep,5,31,2701501200000,True,80
+three conv blocks,0.61,long 80ep,5,32,1917194400000,True,80
+three conv blocks,0.61,long 80ep,5,33,3485808000000,True,80
+three conv blocks,0.61,long 80ep,5,34,5751583200000,True,80
+three conv blocks,0.61,long 80ep,5,35,2265775200000,True,80
+ResNet-18,0.75,GPU 20ep,2,130,3119558400000,False,20
+ResNet-18,0.75,GPU 20ep,2,131,3119558400000,False,20
+ResNet-18,0.75,GPU 20ep,2,132,3119558400000,False,20
+ResNet-18,0.75,GPU 20ep,2,133,3119558400000,False,20
+ResNet-18,0.75,GPU 20ep,3,130,6869059200000,False,20
+ResNet-18,0.75,GPU 20ep,3,131,6869059200000,False,20
+ResNet-18,0.75,GPU 20ep,3,132,6869059200000,False,20
+ResNet-18,0.75,GPU 20ep,3,133,6869059200000,False,20
+ResNet-18,0.75,GPU 20ep,4,130,12078374400000,False,20
+ResNet-18,0.75,GPU 20ep,4,131,12078374400000,False,20
+ResNet-18,0.75,GPU 20ep,4,132,12078374400000,False,20
+ResNet-18,0.75,GPU 20ep,4,133,12078374400000,False,20
+ResNet-18,0.75,GPU 20ep,5,130,18747504000000,False,20
+ResNet-18,0.75,GPU 20ep,5,131,18747504000000,False,20
+ResNet-18,0.75,GPU 20ep,5,132,18747504000000,False,20
+ResNet-18,0.75,GPU 20ep,5,133,18747504000000,False,20
+ResNet-18,0.75,GPU 20ep,6,130,14782046400000,True,20
+ResNet-18,0.75,GPU 20ep,6,131,20157336000000,True,20
+ResNet-18,0.75,GPU 20ep,6,132,20157336000000,True,20
+ResNet-18,0.75,GPU 20ep,6,133,26876448000000,True,20
+ResNet-18,0.75,GPU 20ep,7,130,34641946080000,True,20
+ResNet-18,0.75,GPU 20ep,7,131,25525644480000,True,20
+ResNet-18,0.75,GPU 20ep,7,132,21879123840000,True,20
+ResNet-18,0.75,GPU 20ep,7,133,30995425440000,True,20
+ResNet-18,0.75,GPU 20ep,8,130,30883956480000,True,20
+ResNet-18,0.75,GPU 20ep,8,131,21381200640000,True,20
+ResNet-18,0.75,GPU 20ep,8,132,21381200640000,True,20
+ResNet-18,0.75,GPU 20ep,8,133,26132578560000,True,20
+ResNet-18,0.75,GPU 20ep,12,130,37207175040000,True,20
+ResNet-18,0.75,GPU 20ep,12,131,37207175040000,True,20
+ResNet-18,0.75,GPU 20ep,12,132,37207175040000,True,20
+ResNet-18,0.75,GPU 20ep,12,133,31891864320000,True,20
+ResNet-18,0.75,GPU 20ep,16,130,47113920000000,True,20
+ResNet-18,0.75,GPU 20ep,16,131,47113920000000,True,20
+ResNet-18,0.75,GPU 20ep,24,130,105706425600000,True,20
+ResNet-18,0.75,GPU 20ep,24,131,84565140480000,True,20
+ResNet-18,0.75,GPU 20ep,32,130,150124769280000,True,20
+ResNet-18,0.75,GPU 20ep,32,131,150124769280000,True,20
+ResNet-18,0.75,GPU 20ep,64,130,599219527680000,True,20
+ResNet-18,0.75,GPU 20ep,64,131,599219527680000,True,20
+ResNet-18,0.75,GPU 20ep,64,132,449414645760000,True,20
+ResNet-18,0.75,long 60ep,2,130,9358675200000,False,60
+ResNet-18,0.75,long 60ep,2,131,9358675200000,False,60
+ResNet-18,0.75,long 60ep,2,132,9358675200000,False,60
+ResNet-18,0.75,long 60ep,2,133,9358675200000,False,60
+ResNet-18,0.75,long 60ep,3,130,20607177600000,False,60
+ResNet-18,0.75,long 60ep,3,131,20607177600000,False,60
+ResNet-18,0.75,long 60ep,3,132,20607177600000,False,60
+ResNet-18,0.75,long 60ep,3,133,20607177600000,False,60
+ResNet-18,0.75,long 60ep,4,130,21137155200000,True,60
+ResNet-18,0.75,long 60ep,4,131,23552830080000,True,60
+ResNet-18,0.75,long 60ep,4,132,27780261120000,True,60
+ResNet-18,0.75,long 60ep,4,133,22948911360000,True,60
+ResNet-18,0.75,long 60ep,5,130,19684879200000,True,60
+ResNet-18,0.75,long 60ep,5,131,25309130400000,True,60
+ResNet-18,0.75,long 60ep,5,132,25309130400000,True,60
+ResNet-18,0.75,long 60ep,5,133,21559629600000,True,60
